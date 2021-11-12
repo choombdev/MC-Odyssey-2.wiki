@@ -31,13 +31,13 @@
 
 ## MultiMC Guide
 
-###Installing MultiMC
+### Installing MultiMC
 
 Go to the website https://multimc.org , Click "Download & Install", Choose your operating system and download the program.
 Extract the program to where you want it, such as your desktop, although somewhere close to the root of your drive would be better.
 You have installed MultiMC!
 
-###Adding the Modpack to MultiMC
+### Adding the Modpack to MultiMC
 
 Hit "Add Instance" -> Click "CurseForge" -> Search for "MC Odyssey" -> Click the pack -> Click "Ok" and wait for the pack to finish downloading.
 You have now installed the Modpack!
@@ -59,7 +59,7 @@ Add this to the text box below "Java arguments":
 
 These JVM arguments improve performance and Java's garbage collection. They are recommended by CPW in [this Reddit Post](https://www.reddit.com/r/feedthebeast/comments/5jhuk9/modded_mc_and_memory_usage_a_history_with_a/?ref=share&ref_source=embed&utm_content=body&utm_medium=post_embed&utm_name=b3b9b39eb4e14a5cac26c36a4d1fe148&utm_source=embedly&utm_term=5jhuk9)
 
-###Fixing Modpack Installation
+### Fixing Modpack Installation
 
 Sadly, MultiMC offers no built-in way of repairing your instances. You will have to completely reinstall the pack.
 Right-click your MC Odyssey Instance -> Click "Delete" -> Click "Yes"
