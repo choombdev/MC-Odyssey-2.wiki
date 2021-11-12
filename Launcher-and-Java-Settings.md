@@ -42,13 +42,13 @@ You have installed MultiMC!
 Hit "Add Instance" -> Click "CurseForge" -> Search for "MC Odyssey" -> Click the pack -> Click "Ok" and wait for the pack to finish downloading.
 You have now installed the Modpack!
 
-###Allocating More RAM
+### Allocating More RAM
 
 Right-click your MC Odyssey Instance -> Click Edit Instance -> Click Settings -> Tick "Memory"
 Change the field "Maximum Memory Allocation" to your desired RAM amount in megabytes (1024 x gigabytes)
 Example: 8096MB
 
-You will NOT need more than 8096MB to play MC Odyssey Lite. You will however want at least 7GB to play optimally, in the future allocating more is appreciated.
+You will NOT need more than 8096MB to play MC Odyssey Lite. You will however want at least 10GB to play optimally, in the future allocating more is appreciated.
 
 ### Custom JVM Arguments
 
