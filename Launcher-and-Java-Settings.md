@@ -28,16 +28,53 @@
 3. Scroll down to Java Version setting under the Java Settings group.
 4. Select the latest and highest number, (Preferably Java 1.8.0.301 or more, if it isn't available, please update your Java.)
 
+
 ## MultiMC Guide
 
-[[WIP]]
+###Installing MultiMC
 
-### Installing MultiMC
+Go to the website https://multimc.org , Click "Download & Install", Choose your operating system and download the program.
+Extract the program to where you want it, such as your desktop, although somewhere close to the root of your drive would be better.
+You have installed MultiMC!
 
-### Adding the modpack to MultiMC
+###Adding the Modpack to MultiMC
 
-### Allocating more ram to the modpack
+Hit "Add Instance" -> Click "CurseForge" -> Search for "MC Odyssey" -> Click the pack -> Click "Ok" and wait for the pack to finish downloading.
+You have now installed the Modpack!
+
+###Allocating More RAM
+
+Right-click your MC Odyssey Instance -> Click Edit Instance -> Click Settings -> Tick "Memory"
+Change the field "Maximum Memory Allocation" to your desired RAM amount in megabytes (1024 x gigabytes)
+Example: 8096MB
+
+You will NOT need more than 8096MB to play MC Odyssey Lite. You will however want at least 7GB to play optimally, in the future allocating more is appreciated.
+
+### Custom JVM Arguments
+
+Right-click your MC Odyssey Instance - Click Edit Instance -> Click Settings -> Tick "Java arguments"
+Add this to the text box below "Java arguments":
+
+-XX:+UseG1GC -Dsun.rmi.dgc.server.gcInterval=2147483646 -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
+
+These JVM arguments improve performance and Java's garbage collection. They are recommended by CPW in [this Reddit Post](https://www.reddit.com/r/feedthebeast/comments/5jhuk9/modded_mc_and_memory_usage_a_history_with_a/?ref=share&ref_source=embed&utm_content=body&utm_medium=post_embed&utm_name=b3b9b39eb4e14a5cac26c36a4d1fe148&utm_source=embedly&utm_term=5jhuk9)
+
+###Fixing Modpack Installation
+
+Sadly, MultiMC offers no built-in way of repairing your instances. You will have to completely reinstall the pack.
+Right-click your MC Odyssey Instance -> Click "Delete" -> Click "Yes"
+Re-install your instance through the "Add Instance" button.
+
+You will have to repeat the "Allocating more RAM" and "Custom JVM Arguments" steps.
 
 ### Updating the Modpack
+
+Sadly, MultiMC offers no built-in way of updating your instances. You will have to completely reinstall the pack.
+Backup both your Journeymaps folder and options.txt files.
+Right-click your MC Odyssey Instance -> Click "Delete" -> Click "Yes"
+Re-install your instance through the "Add Instance" button.
+Add both JourneyMaps folder and options.txt file to the new instance.
+
+You will have to repeat the "Allocating more RAM" and "Custom JVM Arguments" steps.
 
 ### OpenJ9 Guide
