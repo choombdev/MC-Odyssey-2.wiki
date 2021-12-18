@@ -69,11 +69,12 @@ You will have to repeat the "Allocating more RAM" and "Custom JVM Arguments" ste
 
 ### Updating the Modpack
 
-Sadly, MultiMC offers no built-in way of updating your instances. You will have to completely reinstall the pack.
-Backup both your Journeymaps folder and options.txt files.
-Right-click your MC Odyssey Instance -> Click "Delete" -> Click "Yes"
-Re-install your instance through the "Add Instance" button.
-Add both JourneyMaps folder and options.txt file to the new instance.
+1. Sadly, MultiMC offers no built-in way of updating your instances. You will have to completely reinstall the pack.
+2. Right click on the installation and hit Minecraft Folder.
+3. Backup both your Journeymaps folder and options.txt files.
+4. Right-click your MC Odyssey Instance -> Click "Delete" -> Click "Yes"
+5. Re-install your instance through the "Add Instance" button.
+6. Add both JourneyMaps folder and options.txt file to the new instance. (Also by right-clicking then clicking 'Minecraft Folder')
 
 You will have to repeat the "Allocating more RAM" and "Custom JVM Arguments" steps.
 
