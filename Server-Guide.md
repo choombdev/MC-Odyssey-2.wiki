@@ -54,3 +54,26 @@ The rest can be changed as you see fit (Details for them below from the Minecraf
 https://minecraft.fandom.com/wiki/Server.properties
 
 # Maintaining your own server
+
+To Maintain your own server's TPS, you'll need to do a few things occasionally, these include but are not limited to:
+
+## Using Custom Arguments.
+Most recommended Arguments are the ones created by Aikars. 
+You should give them a look, personally, and decide whether or not you would like to use them as I can't officially endorse them having not tried them personally but I was told they greatly improve TPS. 
+They are as follows:
+`-Dterminal.jline=false -Dterminal.ansi=true -XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:+AlwaysPreTouch -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1 -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:InitiatingHeapOccupancyPercent=15 -Dusing.aikars.flags=https://mcflags.emc.gs -Daikars.new.flags=true`
+
+## Using Spark/Obfuscate to determine issues.
+Spark and Obfuscate both, in their own ways, determine the cause of trouble. 
+Spark helps me (Through discord support) provide an opinion on what could be causing the lag you'd be facing, Obfuscate would give you a more personal look on what entities are causing the most ticking. 
+
+###For spark, follow this little guide I wrote:
+
+* Run /spark profiler --timeout 50 to see the normal processes in 50 seconds then after 5-10 minutes, run /spark profiler stop and save the link.
+* Run /spark profiler --only-ticks-over 100 to see what is causing ticks that take more than 100 ms then after 5-10 minutes, run /spark profiler stop and save the link.
+
+## Using APTweaks to kill items every now and then.
+[WIP]
+
+## Restarting the server automatically every 12 hours [IMPORTANT].
+Best thing to do to your server is let it restart every 12 hours, this is easily done through Bisecthosting/Multi-craft's website, manually, you'll need to change the launch.bat.
