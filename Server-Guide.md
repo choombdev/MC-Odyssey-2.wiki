@@ -31,7 +31,7 @@ Finished one would most likely be:
 9. Once it's done,  Open the CurseForge launcher and head to the Odyssey installation, hit the three dots and click "Open Folder"
 
 10. Copy the following files from the Client-side installation (The one you just opened!) to the Server folder (The one we created earlier!): 
-[config, defaultconfigs, kubejs, mods, multiblocked, worldshape] 
+[config, defaultconfigs, kubejs, mods worldshape] 
 
 11. Delete the client-side mods (Listed below) from the server folder. 
 
@@ -52,6 +52,15 @@ You should set the server.properties as you see fit but some parts of them shoul
 
 The rest can be changed as you see fit (Details for them below from the Minecraft Fandom Wiki), just remember to only do it when the server's *completely* shut down to avoid any issues.
 https://minecraft.fandom.com/wiki/Server.properties
+
+# Updating your server
+
+Updating the server is simple, but before you do it, head over to the latest update's changelog and check if "Forge Updated" is written in the additions section, if yes, skip over step 1. 
+
+1. Repeat the forge installation steps (1-3) in the Server Creation guide. 
+2. Update the run.bat with the new forge.jar name. 
+3. In your server folder, delete the following folders [config, defaultconfigs, kubejs, mods worldshape] and replace them with the ones in your client.
+
 
 # Maintaining your own server
 
