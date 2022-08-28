@@ -6,7 +6,7 @@
 1. Click the settings cog in the bottom left corner of your Curseforge Launcher
 2. Navigate to Minecraft under the Game Specific group.
 3. Scroll down to Allocated Memory setting under the Java Settings group.
-4. Allocate more ram through the slider noting that the recommended amount of RAM for MC Odyssey 2 is 8GBs while the minimum is 5-6GBs.
+4. Allocate more ram through the slider noting that the recommended amount of RAM for Odyssey 2 is 10GBs while the minimum is 8GBs.
 5. Relaunch the modpack.
 
 ### Custom JVM Arguments
@@ -26,7 +26,7 @@
 1. Click the settings cog in the bottom left corner of your Curseforge Launcher
 2. Navigate to Minecraft under the Game Specific group.
 3. Scroll down to Java Version setting under the Java Settings group.
-4. Select the latest and highest number, (Preferably Java 1.8.0.301 or more, if it isn't available, please update your Java.)
+4. Select the latest and highest number, (Preferably Java 1.8.0.331 or more, if it isn't available, please update your Java.)
 
 
 ## MultiMC Guide
@@ -41,6 +41,8 @@ You have installed MultiMC!
 
 Hit "Add Instance" -> Click "CurseForge" -> Search for "MC Odyssey" -> Click the pack -> Click "Ok" and wait for the pack to finish downloading.
 You have now installed the Modpack!
+
+EDIT: As of right now, this method does not work, you would probably have to use Curseforge to download the pack before moving over to MultiMC, follow the method above for such.
 
 ### Allocating More RAM
 
@@ -63,7 +65,7 @@ These JVM arguments improve performance and Java's garbage collection. They are 
 
 Sadly, MultiMC offers no built-in way of repairing your instances. You will have to completely reinstall the pack.
 Right-click your MC Odyssey Instance -> Click "Delete" -> Click "Yes"
-Re-install your instance through the "Add Instance" button.
+Re-install your instance through the same as above.
 
 You will have to repeat the "Allocating more RAM" and "Custom JVM Arguments" steps.
 
@@ -77,5 +79,3 @@ You will have to repeat the "Allocating more RAM" and "Custom JVM Arguments" ste
 6. Add both JourneyMaps folder and options.txt file to the new instance. (Also by right-clicking then clicking 'Minecraft Folder')
 
 You will have to repeat the "Allocating more RAM" and "Custom JVM Arguments" steps.
-
-### OpenJ9 Guide
