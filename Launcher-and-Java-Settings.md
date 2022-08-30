@@ -42,7 +42,8 @@ You have installed MultiMC!
 Hit "Add Instance" -> Click "CurseForge" -> Search for "MC Odyssey" -> Click the pack -> Click "Ok" and wait for the pack to finish downloading.
 You have now installed the Modpack!
 
-EDIT: As of right now, this method does not work, you would probably have to use Curseforge to download the pack before moving over to MultiMC, follow the method above for such.
+EDIT: As of right now, this method does not work, you would probably have to use Curseforge to download the pack before moving over to MultiMC, follow the method above for such. 
+You should be able to download most mods through MultiMC/PolyMC and just move the mods over from Curseforge (or Manually, if you'd like to ditch Curse completely)
 
 ### Allocating More RAM
 
