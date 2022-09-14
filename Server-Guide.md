@@ -31,7 +31,7 @@ Finished one would most likely be:
 9. Once it's done,  Open the CurseForge launcher and head to the Odyssey installation, hit the three dots and click "Open Folder"
 
 10. Copy the following files from the Client-side installation (The one you just opened!) to the Server folder (The one we created earlier!): 
-[config, defaultconfigs, kubejs, mods worldshape] 
+[config, defaultconfigs, kubejs, mods, schematics worldshape] 
 
 11. Delete the client-side mods (Listed below) from the server folder. 
 
@@ -40,7 +40,7 @@ Finished one would most likely be:
 13. Launch the server once more (But remember to set the server's properties, more on this below, don't skip it!) 
 
 ### Client-side Mods
-`Ding, Extreme Sound Muffler, Better Biome Blend, Better Advancements, ClientTweaks, Configured, CTM, Controlling, CraftPresence, FPSReducer, GameMenuRemoveGFARB, GameMenuModOption, Legendary Tooltips, LoadMyResources, Extra Overlay, DrippyLoadingScreen,  Rubidium, Overloaded Armor Bar, OAuth, SeamlessLoadingScreen, SoundDeviceOptions, My Server Is Compatible, Toast Control, TipTheScales, EquipmentCompare, Mod Name Tooltip, Entity Culling, FancyMenu`
+`Ding, Extreme Sound Muffler, Better Biome Blend, Better Advancements, ClientTweaks, Configured, CTM, Controlling, CraftPresence, FPSReducer, GameMenuRemoveGFARB, GameMenuModOption, LoadMyResources, Extra Overlay, DrippyLoadingScreen,  Rubidium, Overloaded Armor Bar, OAuth, SeamlessLoadingScreen, SoundDeviceOptions, My Server Is Compatible, Toast Control, TipTheScales, EquipmentCompare, Mod Name Tooltip, Entity Culling, FancyMenu`
 
 
 ### Server.properties
@@ -59,7 +59,7 @@ Updating the server is simple, but before you do it, head over to the latest upd
 
 1. Repeat the forge installation steps (1-3) in the Server Creation guide. 
 2. Update the run.bat with the new forge.jar name. 
-3. In your server folder, delete the following folders [config, defaultconfigs, kubejs, mods worldshape] and replace them with the ones in your client.
+3. In your server folder, delete the following folders [config, defaultconfigs, kubejs, mods, schematics, worldshape] and replace them with the ones in your client.
 
 
 # Maintaining your own server
