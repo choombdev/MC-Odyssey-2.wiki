@@ -86,3 +86,19 @@ Spark helps me (Through discord support) provide an opinion on what could be cau
 
 ## Restarting the server automatically every 12 hours [IMPORTANT].
 Best thing to do to your server is let it restart every 12 hours, this is easily done through Bisecthosting/Multi-craft's website, manually, you'll need to change the launch.bat.
+
+## Limited Chunkloading
+
+Odyssey 2 contains a mod called Limited Chunks, which after a specificed amount of time [Default for Odyssey 2 is 6 hours] of inactivity by a player, it stops loading their chunks, until they log back in. 
+
+To configure this mod, head to the config folder in your server's directory and open `limitedchunks-common.toml`. 
+Inside, you'll be able to find the following options:
+
+**	How long a player can keep chunkloaded chunks active after logging out.**
+Put in a number between 0 minutes (Chunks stop loading after player quitting) and 2000 minutes (33 hours), default in the pack is set to 6 hours, which should work well for your server if public.
+**	Print log messages for which chunk tickets are unloaded where.**
+Sends a message in your console/logs when a chunk is unloaded and shows where.
+**	List of excluded ticket/chunkload types, these are mod-specific. : e.g. format :  ["mekanism", "player"]**
+You can put in a mod's name [i.e mekanism] to keep it chunkloading while players are offline, even after the time passes.
+
+
