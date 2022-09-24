@@ -5,6 +5,9 @@
 The easiest method to create a server is through the Bisecthosting support, as they offer full modpack installation. 
 If you don't already own a server with them, use code Odyssey for 25% off. 
 
+## Server Starter Method
+To use Server Starter, simply download the Serverpack and launch the `startserver.bat` file, let it progress, then type TRUE to confirm EULA when prompted. 
+
 ## Manual Method
 
 ### Installation Process
