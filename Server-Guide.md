@@ -40,7 +40,7 @@ Finished one would most likely be:
 13. Launch the server once more (But remember to set the server's properties, more on this below, don't skip it!) 
 
 ### Client-side Mods
-`Ding, Extreme Sound Muffler, Better Biome Blend, Better Advancements, ClientTweaks, Configured, CTM, Controlling, CraftPresence, FPSReducer, GameMenuRemoveGFARB, GameMenuModOption, LoadMyResources, Extra Overlay, DrippyLoadingScreen,  Rubidium, Overloaded Armor Bar, OAuth, SeamlessLoadingScreen, SoundDeviceOptions, My Server Is Compatible, Toast Control, TipTheScales, EquipmentCompare, Mod Name Tooltip, Entity Culling, FancyMenu`
+`Ding, Extreme Sound Muffler, Better Biome Blend, Better Advancements, ClientTweaks, Configured, CTM, Controlling, CraftPresence, FPSReducer, GameMenuRemoveGFARB, GameMenuModOption, LoadMyResources, More Extra Overlays, DrippyLoadingScreen,  Rubidium, Overloaded Armor Bar, OAuth, SeamlessLoadingScreen, SoundDeviceOptions, My Server Is Compatible, Toast Control, TipTheScales, Mod Name Tooltip, Entity Culling, FancyMenu`
 
 
 ### Server.properties
